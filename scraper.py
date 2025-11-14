@@ -11,3 +11,10 @@ PASSWORD = os.getenv("EMAIL_PASSWORD")
 print(EMAIL)
 print(PASSWORD)
 
+
+app = FastAPI()
+
+@app.get("/") 
+async def root():
+    return{"message": "Soy el scrapper"}
+    
