@@ -1,0 +1,42 @@
+
+# Archivos de entorno
+# ¡MUY IMPORTANTE! Contiene secretos como contraseñas y API keys.
+.env
+.env.*
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos generados por las pruebas de Playwright
+
+# Capturas de pantalla generadas por los tests
+*.png
+
+# Reportes de Playwright
+playwright-report/
+test-results/
+
+# Binarios de los navegadores de Playwright
+ms-playwright/
+
+# Archivos de configuración de IDEs/editores
+.vscode/
+.idea/
+
+# Dependencias y paquetes
+build/
+dist/
+*.egg-info/
+
+# Logs y caché
+.pytest_cache/
+.cache
+pip-log.txt
